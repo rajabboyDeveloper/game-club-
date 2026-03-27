@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NexusGG – The ultimate gaming club for competitive and casual gamers. Join tournaments, events, and a passionate community." />
+  <title>NexusGG — Game Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ════════════════ NAV ════════════════ -->
+  <header class="nav-header" id="navbar">
+    <a href="#" class="logo" aria-label="NexusGG Home">
+      <span class="logo-icon">⬡</span>
+      <span class="logo-text">Nexus<em>GG</em></span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#games" class="nav-link">Games</a>
+      <a href="#events" class="nav-link">Events</a>
+      <a href="#team" class="nav-link">Team</a>
+      <a href="#join" class="nav-link nav-cta">Join Us</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ════════════════ HERO ════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-particles" id="particles" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🎮 Est. 2020 · Over 2,400 Members</div>
+      <h1 class="hero-title">
+        Level Up Your <br /><span class="gradient-text">Game Life</span>
+      </h1>
+      <p class="hero-sub">
+        NexusGG is a premium gaming club where competitive spirits and casual players unite. Tournaments, training sessions, epic events — all in one arena.
+      </p>
+      <div class="hero-actions">
+        <a href="#join" class="btn btn-primary" id="hero-join-btn">
+          <span>Join the Club</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#events" class="btn btn-ghost">View Events</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="2400">0</span><span>+</span><div class="stat-label">Members</div></div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat"><span class="stat-num" data-target="180">0</span><span>+</span><div class="stat-label">Tournaments</div></div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat"><span class="stat-num" data-target="15">0</span><span>+</span><div class="stat-label">Games</div></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ════════════════ ABOUT ════════════════ -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-label">Who We Are</div>
+      <h2 class="section-title">More Than a <span class="gradient-text">Gaming Club</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>NexusGG was founded with a simple mission: create a space where gamers of all levels can come together, compete, grow, and belong. Whether you're grinding for rank or just vibing with friends — there's a place for you here.</p>
+          <p>We organize weekly scrimmages, monthly tournaments with real prizes, streaming workshops, and exclusive community events. Our state-of-the-art gaming lounge is open 7 days a week.</p>
+          <ul class="about-perks">
+            <li>🏆 Cash prize tournaments every month</li>
+            <li>🎧 Pro coaching & skill workshops</li>
+            <li>📡 High-speed 1Gbps network setup</li>
+            <li>🤝 Inclusive community for all skill levels</li>
+          </ul>
+        </div>
+        <div class="about-cards">
+          <div class="about-card card-glow" data-delay="0">
+            <div class="about-card-icon">🕹️</div>
+            <h3>Play</h3>
+            <p>Access to 15+ titles across PC, console & VR — anytime, anyone.</p>
+          </div>
+          <div class="about-card card-glow" data-delay="100">
+            <div class="about-card-icon">⚔️</div>
+            <h3>Compete</h3>
+            <p>Ranked ladders, weekly cups, and major championship events.</p>
+          </div>
+          <div class="about-card card-glow" data-delay="200">
+            <div class="about-card-icon">🌐</div>
+            <h3>Connect</h3>
+            <p>Discord community, live streams, and social hangout nights.</p>
+          </div>
+          <div class="about-card card-glow" data-delay="300">
+            <div class="about-card-icon">📈</div>
+            <h3>Improve</h3>
+            <p>Coaching, VOD reviews, and ranked strategy workshops.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ GAMES ════════════════ -->
+  <section class="section games-section" id="games">
+    <div class="container">
+      <div class="section-label">Our Library</div>
+      <h2 class="section-title">Featured <span class="gradient-text">Games</span></h2>
+      <div class="games-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fps">FPS</button>
+        <button class="filter-btn" data-filter="moba">MOBA</button>
+        <button class="filter-btn" data-filter="battle">Battle Royale</button>
+        <button class="filter-btn" data-filter="sport">Sport</button>
+      </div>
+      <div class="games-grid" id="games-grid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ EVENTS ════════════════ -->
+  <section class="section events-section" id="events">
+    <div class="container">
+      <div class="section-label">Calendar</div>
+      <h2 class="section-title">Upcoming <span class="gradient-text">Events</span></h2>
+      <div class="events-list" id="events-list">
+        <!-- Events injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ TEAM ════════════════ -->
+  <section class="section team-section" id="team">
+    <div class="container">
+      <div class="section-label">The Crew</div>
+      <h2 class="section-title">Meet Our <span class="gradient-text">Team</span></h2>
+      <div class="team-grid" id="team-grid">
+        <!-- Team cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ JOIN ════════════════ -->
+  <section class="section join-section" id="join">
+    <div class="join-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="join-box card-glow">
+        <div class="section-label">Ready?</div>
+        <h2 class="section-title">Join <span class="gradient-text">NexusGG</span> Today</h2>
+        <p class="join-sub">Pick your plan, create your profile, and start playing — it takes less than 2 minutes.</p>
+        <div class="plans-grid">
+          <div class="plan-card" id="plan-free">
+            <div class="plan-badge">Free</div>
+            <div class="plan-name">Explorer</div>
+            <div class="plan-price">$0<span>/mo</span></div>
+            <ul class="plan-perks">
+              <li>✓ Community Discord access</li>
+              <li>✓ 3 events/month</li>
+              <li>✓ Public leaderboards</li>
+              <li class="muted">✗ Coaching sessions</li>
+              <li class="muted">✗ Priority tournament slots</li>
+            </ul>
+            <a href="#" class="btn btn-ghost w-full" id="plan-free-btn">Get Started Free</a>
+          </div>
+          <div class="plan-card plan-popular" id="plan-pro">
+            <div class="plan-badge popular-badge">⭐ Most Popular</div>
+            <div class="plan-name">Pro Gamer</div>
+            <div class="plan-price">$9<span>/mo</span></div>
+            <ul class="plan-perks">
+              <li>✓ Everything in Explorer</li>
+              <li>✓ Unlimited events</li>
+              <li>✓ 2 coaching sessions/month</li>
+              <li>✓ Priority tournament slots</li>
+              <li>✓ Exclusive Pro lounge</li>
+            </ul>
+            <a href="#" class="btn btn-primary w-full" id="plan-pro-btn">Go Pro</a>
+          </div>
+          <div class="plan-card" id="plan-elite">
+            <div class="plan-badge">Elite</div>
+            <div class="plan-name">Champion</div>
+            <div class="plan-price">$19<span>/mo</span></div>
+            <ul class="plan-perks">
+              <li>✓ Everything in Pro</li>
+              <li>✓ Unlimited coaching</li>
+              <li>✓ Team management tools</li>
+              <li>✓ Event creation rights</li>
+              <li>✓ NexusGG jersey kit</li>
+            </ul>
+            <a href="#" class="btn btn-ghost w-full" id="plan-champion-btn">Become Champion</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════ FOOTER ════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo" aria-label="NexusGG Home">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">Nexus<em>GG</em></span>
+      </a>
+      <p class="footer-tagline">Where gamers become legends.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact</a>
+        <a href="#">Discord</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#" aria-label="Discord" class="social-btn" id="footer-discord">💬</a>
+        <a href="#" aria-label="Twitch" class="social-btn" id="footer-twitch">🎮</a>
+        <a href="#" aria-label="YouTube" class="social-btn" id="footer-youtube">▶</a>
+        <a href="#" aria-label="Twitter" class="social-btn" id="footer-twitter">🐦</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 NexusGG. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
